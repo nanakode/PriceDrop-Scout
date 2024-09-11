@@ -1,0 +1,3 @@
+// tracked items config (jsonl-like for simplicity)
+# url threshold currency
+https://example.com/item/1 199.99 USD
