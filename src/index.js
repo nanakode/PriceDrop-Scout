@@ -1,3 +1,4 @@
+import { parseTracked } from './parser.js';
 export async function run(argv){
   const args = argv.slice(2);
   if(args.includes('--help')){
