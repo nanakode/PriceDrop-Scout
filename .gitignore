@@ -1,7 +1,7 @@
-node_modules
-.DS_Store
+logs
+**/.cache
 .env
 coverage
-**/.cache
+.DS_Store
 .tmp
-logs
+node_modules
