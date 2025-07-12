@@ -5,7 +5,7 @@ export function parseTracked(text){
     .map(l=>{
       const [url, thr, cur] = l.split(/\s+/);
       const threshold = Number(thr);
-      if(!url || !Number.isFinite(threshold)) throw new Error('Invalid line: '+l);
+      if(!url || !Number.isFinite(threshold)) throw new Error('Malformed tracked entry: '+l);
       return { url, threshold, currency: cur || 'USD' };
     });
 }
